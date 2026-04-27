@@ -1,0 +1,118 @@
+{
+  "olivetti": {
+    "n_shots": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "results": [
+      {
+        "wave": 0.4625,
+        "nn_pixel": 0.5375,
+        "nn_fft": 0.5,
+        "cnn": 0.025,
+        "resnet": 0.0875
+      },
+      {
+        "wave": 0.5875,
+        "nn_pixel": 0.7875,
+        "nn_fft": 0.6625,
+        "cnn": 0.025,
+        "resnet": 0.125
+      },
+      {
+        "wave": 0.725,
+        "nn_pixel": 0.85,
+        "nn_fft": 0.775,
+        "cnn": 0.025,
+        "resnet": 0.1625
+      },
+      {
+        "wave": 0.6875,
+        "nn_pixel": 0.8375,
+        "nn_fft": 0.7375,
+        "cnn": 0.025,
+        "resnet": 0.25
+      },
+      {
+        "wave": 0.7875,
+        "nn_pixel": 0.875,
+        "nn_fft": 0.9,
+        "cnn": 0.025,
+        "resnet": 0.325
+      },
+      {
+        "wave": 0.7875,
+        "nn_pixel": 0.95,
+        "nn_fft": 0.85,
+        "cnn": 0.025,
+        "resnet": 0.475
+      },
+      {
+        "wave": 0.75,
+        "nn_pixel": 0.9625,
+        "nn_fft": 0.8875,
+        "cnn": 0.025,
+        "resnet": 0.675
+      },
+      {
+        "wave": 0.8,
+        "nn_pixel": 0.9625,
+        "nn_fft": 0.925,
+        "cnn": 0.025,
+        "resnet": 0.5
+      }
+    ]
+  },
+  "texture": {
+    "n_sizes": [
+      5,
+      10,
+      20,
+      30,
+      50
+    ],
+    "results": [
+      {
+        "wave": 0.709,
+        "nn_pixel": 0.74,
+        "nn_fft": 0.874,
+        "cnn": 0.197,
+        "resnet": 0.971
+      },
+      {
+        "wave": 0.732,
+        "nn_pixel": 0.809,
+        "nn_fft": 0.923,
+        "cnn": 0.1,
+        "resnet": 0.987
+      },
+      {
+        "wave": 0.784,
+        "nn_pixel": 0.875,
+        "nn_fft": 0.976,
+        "cnn": 0.445,
+        "resnet": 1.0
+      },
+      {
+        "wave": 0.789,
+        "nn_pixel": 0.9,
+        "nn_fft": 1.0,
+        "cnn": 0.213,
+        "resnet": 1.0
+      },
+      {
+        "wave": 0.809,
+        "nn_pixel": 0.9,
+        "nn_fft": 1.0,
+        "cnn": 0.73,
+        "resnet": 1.0
+      }
+    ]
+  }
+}

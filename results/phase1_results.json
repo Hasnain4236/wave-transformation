@@ -1,0 +1,10 @@
+{
+  "Wave Sig (Color, Log)": 0.3515,
+  "Wave Sig (Gray, Log)": 0.3375,
+  "Wave Sig (Color, Raw)": 0.3245,
+  "Wave Sig (Phase)": 0.3155,
+  "Pixel KNN (k=5)": 0.2675,
+  "FFT KNN (k=5)": 0.278,
+  "FFT Linear SVM": 0.3735,
+  "Simple CNN": 0.4405
+}
